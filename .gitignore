@@ -1,0 +1,7 @@
+/venv
+/adaptateur
+/checkpoints
+/modele_fusionne
+/sortie
+/train.jsonl
+/val.jsonl
